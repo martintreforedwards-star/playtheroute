@@ -64,6 +64,13 @@ option{color:white;background:#111827}
 .footer-text a:hover{color:white}
 .clear-stamp{text-align:center;margin-top:10px;color:#9ca3af;font-size:.85rem;text-decoration:underline;cursor:pointer}
 .clear-stamp:hover{color:white}
+.more-games{margin-top:32px;background:#111827;border:2px solid #1e3a8a;border-radius:18px;padding:16px 18px}
+.more-games-title{font-weight:800;font-size:.95rem;margin-bottom:10px}
+.more-games a{display:flex;align-items:baseline;gap:10px;padding:10px 0;color:white;text-decoration:none;border-top:1px solid rgba(255,255,255,.08)}
+.more-games a:first-of-type{border-top:none}
+.more-games a:hover .more-games-name{color:#4ade80}
+.more-games-name{font-weight:700;white-space:nowrap;transition:.2s}
+.more-games-desc{color:#9ca3af;font-size:.85rem}
 </style>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "c833615752f94332b069834bd7f188c2"}'></script><!-- End Cloudflare Web Analytics -->
 </head>
@@ -138,6 +145,18 @@ option{color:white;background:#111827}
 <div id="networkStatus" class="network-status live">🟢 Live now — 21 networks available</div>
 
 <div style="text-align:center;margin-top:10px;"><a href="cy/index.html" style="color:#9ca3af;font-size:.85rem;text-decoration:none;">Cymraeg</a> &nbsp;•&nbsp; <a href="gd/index.html" style="color:#9ca3af;font-size:.85rem;text-decoration:none;">Gàidhlig</a></div>
+
+<div class="more-games">
+  <div class="more-games-title">🚂 More daily games</div>
+  <a href="https://chuggy.app/?ref=theroute" target="_blank" rel="noopener">
+    <span class="more-games-name">Chuggy</span>
+    <span class="more-games-desc">Daily trivia on a steam railway: you get the answer, you write the question.</span>
+  </a>
+  <a href="https://samey.uk/" target="_blank" rel="noopener">
+    <span class="more-games-name">Samey</span>
+    <span class="more-games-desc">Daily word games from the maker of The Route.</span>
+  </a>
+</div>
 
 <div class="footer-text">
   Built for UK commuters.
